@@ -1,5 +1,7 @@
 streamlit
 google-genai
-yfinance
+gspread
+google-auth
 pandas
+pydantic
 python-dotenv
